@@ -1,0 +1,21 @@
+Order ID: ce7ae3f3-c69c-4231-86f8-b636b3011322
+Customer: Sri
+Item: Biryani
+Quantity: 2
+
+
+Order ID: 87c6741e-a03f-46a1-847e-4d73e16dda06
+Customer: guna
+Item: Biryani
+Quantity: 1
+
+Order ID: 2a253058-e7ee-43fe-a890-12165d357505
+Customer: teja
+Item: rice
+Quantity: 1
+
+Order ID: d8765a67-0ee3-455a-a961-2747e9c0055b
+Customer: s
+Item: r
+Quantity: 1
+
